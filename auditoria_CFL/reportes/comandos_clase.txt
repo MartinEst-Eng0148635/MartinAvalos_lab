@@ -1,0 +1,28 @@
+    1  sudo apt update
+    2  whoami
+    3  pwd
+    4  hostname -I
+    5  ip addr
+    6  docker run -d --name victima alpine sleep 3600
+    7  docker ps
+    8  ip addr
+    9  ping -c 3 victima
+   10  docker ps -a --filter name=victima --format '{{.Names}}\t{{.Status}}'
+   11  ping -c 3 victima
+   12  ping -c 3 172.17.0.2
+   13  pwd
+   14  mkdir -p auditoria_CFL/reportes auditoria_CFL/evidencias
+   15  cd auditoria_CFL/reportes
+   16  touch bitacora.txt
+   17  ping -c 5 172.17.0.2
+   18  nmap -sV 172.17.0.2
+   19  nmap -F 172.17.0.2 > reporte_nmap.txt
+   20  cat reporte_nmap.txt
+   21  grep "open" reporte_nmap.txt
+   22  grep "445" reporte_nmap.txt
+   23  nmap -F 172.17.0.2 > reporte_nmap.txt
+   24  grep "open" reporte_nmap.txt
+   25  nano bitacora.txt
+   26  date > final.txt && whoami >> final.txt && hostname -I >> final.txt
+   27  cp final.txt ../evidencias/
+   28  history > comandos_clase.txt

@@ -1,0 +1,1 @@
+"Se detectó el puerto 22 abierto correspondiente al servicio SSH en el contenedor víctima".
